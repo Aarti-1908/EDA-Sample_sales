@@ -1,0 +1,11 @@
+date,product_name,sales_person,quantity,unit_price,total_amount,customer_type,region
+2025-01-01,Laptop,John Smith,3,1200,3600,Business,North
+2025-01-02,Mouse,Jane Doe,5,25,125,Retail,South
+2025-01-03,Keyboard,Bob Johnson,7,75,525,Business,East
+2025-01-04,Monitor,Sarah Lee,4,450,1800,Retail,West
+2025-01-05,Headphones,Mike Wilson,8,85,340,Retail,North
+2025-01-06,Tablet,Anna Clark,2,350,350,Enterprise,South
+2025-01-07,Printer,Tom Brown,6,150,900,Business,East
+2025-01-08,Camera,Lisa Davis,9,95,855,Retail,West
+2025-01-09,Speakers,David Miller,5,120,600,Business,North
+2025-01-10,Phone,Emily Williams,3,800,2400,Individual,South
